@@ -198,7 +198,7 @@ section{padding:72px 0}
 .mbar .btn{padding:15px 10px;font-size:1rem}
 @media(min-width:900px){.mbar{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-:root{--brand:#0e7490;--brand-dark:#082f3a;--accent:#fbbf24;--accent-ink:#082f3a;--hero-bg:linear-gradient(180deg,#ecf7fa 0%,#ffffff 100%);}.brand{font-size:1.25rem}.brand b{font-weight:800}
+:root{--brand:#0e7490;--brand-dark:#082f3a;--accent:#fbbf24;--accent-ink:#082f3a;--hero-bg:linear-gradient(180deg,#ecf7fa 0%,#ffffff 100%);}.brand{font-size:1.25rem}.brand b{font-weight:800}.concept{overflow-wrap:anywhere}
 @media(min-width:900px){.gal.c3{grid-template-columns:repeat(3,1fr)}}
 h1,h2,h3{text-wrap:balance}
 a[href^="tel:"]{white-space:nowrap}
@@ -242,6 +242,20 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:899px){.hero.cover:before{background:color-mix(in srgb,var(--brand-dark) 84%,transparent)}}
 @media(min-width:900px){.hero.flip .wrap{grid-template-columns:.95fr 1.05fr}.hero.flip .hero-media{order:-1}.hero.flip .badge{left:auto;right:-30px}}
 .hero.flip .hero-media>img{border-radius:24px 120px 24px 24px}
+
+/* key facts strip: hero.panel moved under a photo hero (opt-in with hero.panel_strip) */
+.kfacts{padding:44px 0;background:linear-gradient(155deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff}
+.kfacts .wrap{display:grid;gap:22px}
+.kf-k{display:block;font:700 .74rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-bottom:10px}
+.kfacts h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.kf-f{margin-top:10px;font-size:.92rem;opacity:.85}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kf li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;min-width:0}
+.kf li svg{flex:none;margin-top:2px;color:var(--accent)}
+.kf li b{display:block;font-family:var(--display);font-size:1rem}
+.kf li span{display:block;font-size:.88rem;opacity:.88;line-height:1.45;margin-top:2px}
+@media(min-width:700px){.kf{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.kfacts .wrap{grid-template-columns:.8fr 2.2fr;align-items:center;gap:40px}.kf{grid-template-columns:repeat(4,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Queen Anne Glass Ltd", "description": "Manufacturers of double glazed units, glass suppliers and decorative glass specialists in Bury since 1991. We replace failed units in windows, doors, patios, French casements and conservatories. Free quotes.", "telephone": "+44 161 761 2120", "email": "mick@queenanneglass.co.uk", "url": "https://www.queenanneglass.co.uk/", "address": {"@type": "PostalAddress", "streetAddress": "Unit 19, Chesham Industrial Estate, Oram Street", "addressLocality": "Bury", "addressRegion": "Greater Manchester", "postalCode": "BL9 6EN", "addressCountry": "GB"}, "areaServed": "Bury and Greater Manchester", "foundingDate": "1991", "knowsAbout": ["Double glazed units", "Replacement glass", "Decorative glass", "Mirrors"]}</script>
 </head>
@@ -284,6 +298,15 @@ a[href^="tel:"]{white-space:nowrap}
   </div>
  </div>
 </section>
+
+
+<section class="kfacts" aria-labelledby="h-kfacts">
+ <div class="wrap">
+  <div class="kf-head"><span class="kf-k">We replace failed units in</span><h2 id="h-kfacts">Any window, door or conservatory</h2></div>
+  <ul class="kf"><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><div><b>Windows &amp; doors</b><span>Including French casements</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><div><b>Patios &amp; conservatories</b><span>Large panes and roof units</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg><div><b>Any frame</b><span>Hardwood, softwood, aluminium &amp; uPVC</span></div></li></ul>
+ </div>
+</section>
+
 
 
 <section class="strip" aria-label="At a glance">

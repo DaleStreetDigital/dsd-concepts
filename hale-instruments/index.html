@@ -198,7 +198,7 @@ section{padding:72px 0}
 .mbar .btn{padding:15px 10px;font-size:1rem}
 @media(min-width:900px){.mbar{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-:root{--brand:#c1121f;--brand-dark:#101828;--accent:#ffb703;--accent-ink:#101828;--hero-bg:linear-gradient(180deg,#f3f5f8 0%,#ffffff 100%);}.brand{font-size:1.25rem}.brand b{font-weight:800}
+:root{--brand:#c1121f;--brand-dark:#101828;--accent:#ffb703;--accent-ink:#101828;--hero-bg:linear-gradient(180deg,#f3f5f8 0%,#ffffff 100%);}.brand{font-size:1.25rem}.brand b{font-weight:800}.concept{overflow-wrap:anywhere}
 @media(min-width:900px){.gal.c3{grid-template-columns:repeat(3,1fr)}}
 h1,h2,h3{text-wrap:balance}
 a[href^="tel:"]{white-space:nowrap}
@@ -242,6 +242,20 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:899px){.hero.cover:before{background:color-mix(in srgb,var(--brand-dark) 84%,transparent)}}
 @media(min-width:900px){.hero.flip .wrap{grid-template-columns:.95fr 1.05fr}.hero.flip .hero-media{order:-1}.hero.flip .badge{left:auto;right:-30px}}
 .hero.flip .hero-media>img{border-radius:24px 120px 24px 24px}
+
+/* key facts strip: hero.panel moved under a photo hero (opt-in with hero.panel_strip) */
+.kfacts{padding:44px 0;background:linear-gradient(155deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff}
+.kfacts .wrap{display:grid;gap:22px}
+.kf-k{display:block;font:700 .74rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-bottom:10px}
+.kfacts h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.kf-f{margin-top:10px;font-size:.92rem;opacity:.85}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kf li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;min-width:0}
+.kf li svg{flex:none;margin-top:2px;color:var(--accent)}
+.kf li b{display:block;font-family:var(--display);font-size:1rem}
+.kf li span{display:block;font-size:.88rem;opacity:.88;line-height:1.45;margin-top:2px}
+@media(min-width:700px){.kf{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.kfacts .wrap{grid-template-columns:.8fr 2.2fr;align-items:center;gap:40px}.kf{grid-template-columns:repeat(4,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Store", "name": "Hale Instruments Ltd", "description": "Family stocking distributor since 1980. Sole UK franchised distributor for Ducati Energia – the largest stock of AC motor capacitors in Europe. Electronic components, PFC capacitors, relays, sensors, chokes and toroids. £10 minimum order.", "telephone": "+44 161 941 4540", "email": "sales@haleinst.com", "url": "https://www.haleinst.com/", "address": {"@type": "PostalAddress", "streetAddress": "Unit 18, Atlantic Business Centre, Atlantic Street, Broadheath", "addressLocality": "Altrincham", "addressRegion": "Cheshire", "postalCode": "WA14 5NQ", "addressCountry": "GB"}, "areaServed": "Worldwide", "foundingDate": "1980", "knowsAbout": ["AC motor capacitors", "Power factor correction", "Electronic components", "Ducati Energia"]}</script>
 </head>
@@ -278,12 +292,21 @@ a[href^="tel:"]{white-space:nowrap}
   </div>
   <div class="hero-media">
    
-   <img src="assets/img/hero.jpg" alt="Stock photo: close-up of an electronic circuit board" width="900" height="740" fetchpriority="high">
+   <img src="assets/img/hero.jpg" alt="Stock photo: three AC motor capacitors" width="900" height="740" fetchpriority="high">
    
    <div class="badge"><div class="big">1980</div><div class="sm"><b>family company since</b>Altrincham, Cheshire</div></div>
   </div>
  </div>
 </section>
+
+
+<section class="kfacts" aria-labelledby="h-kfacts">
+ <div class="wrap">
+  <div class="kf-head"><span class="kf-k">Why buyers choose us</span><h2 id="h-kfacts">Stock, speed and expert advice</h2></div>
+  <ul class="kf"><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg><div><b>Largest stock in Europe</b><span>Ducati motor-run and motor-start capacitors</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><div><b>Same-day despatch</b><span>To national and international addresses</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg><div><b>Sole UK franchised distributor</b><span>For Ducati Energia, Italy</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><div><b>Worldwide sourcing</b><span>Components from most manufacturers</span></div></li></ul>
+ </div>
+</section>
+
 
 
 <section class="strip" aria-label="At a glance">
@@ -386,7 +409,7 @@ a[href^="tel:"]{white-space:nowrap}
  <div class="wrap">
   <div><b>Hale Instruments Ltd</b><br>Unit 18, Atlantic Business Centre, Atlantic Street, Broadheath, Altrincham, WA14 5NQ<br><a href="tel:+441619414540">0161 941 4540</a> · <a href="mailto:sales@haleinst.com">sales@haleinst.com</a><br>Hale Instruments Limited, registered in England No. 1518582.</div>
   <div>© 2026 Hale Instruments Ltd</div>
-  <p class="concept">Concept redesign by <a href="https://dalestreetdigital.com" rel="noopener">Dale Street Digital</a> — a sample for Hale Instruments Ltd, not the live website. Product information and company details from haleinst.com. Stock photo: rawpixel.com (CC0 public domain).</p>
+  <p class="concept">Concept redesign by <a href="https://dalestreetdigital.com" rel="noopener">Dale Street Digital</a> — a sample for Hale Instruments Ltd, not the live website. Product information and company details from haleinst.com. Stock photo: “Capacitores de arranque para motores monofásicos” by Personaamigable, CC BY-SA 4.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Capacitores_de_arranque_para_motores_monofasicos.jpg), illustrative.</p>
  </div>
 </footer>
 

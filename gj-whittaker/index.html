@@ -9,7 +9,7 @@
 <meta property="og:title" content="G&amp;J Whittaker Electrical Contractors | Family-owned electricians in Warrington since 1971">
 <meta property="og:description" content="Warrington based, family owned electricians established since 1971. NICEIC approved contractor &amp; domestic installer, genuine 24 hour emergency call out. Call 01925 600833 or 07710 927007.">
 <meta property="og:type" content="website">
-
+<meta property="og:image" content="assets/img/hero.jpg">
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="robots" content="noindex">
@@ -198,7 +198,7 @@ section{padding:72px 0}
 .mbar .btn{padding:15px 10px;font-size:1rem}
 @media(min-width:900px){.mbar{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-:root{--brand:#b91c1c;--brand-dark:#2b0a0a;--accent:#fde68a;--accent-ink:#2b0a0a;--hero-bg:linear-gradient(170deg,#fdf6ec 0%,#ffffff 65%);}.brand{font-size:1.25rem}.brand b{font-weight:800}.hero h1{letter-spacing:-.02em}html,body{overflow-x:hidden}#contact *{min-width:0}.cinfo a{overflow-wrap:anywhere}
+:root{--brand:#b91c1c;--brand-dark:#2b0a0a;--accent:#fde68a;--accent-ink:#2b0a0a;--hero-bg:linear-gradient(170deg,#fdf6ec 0%,#ffffff 65%);}.brand{font-size:1.25rem}.brand b{font-weight:800}.hero h1{letter-spacing:-.02em}html,body{overflow-x:hidden}#contact *{min-width:0}.cinfo a{overflow-wrap:anywhere}.concept{overflow-wrap:anywhere}
 @media(min-width:900px){.gal.c3{grid-template-columns:repeat(3,1fr)}}
 h1,h2,h3{text-wrap:balance}
 a[href^="tel:"]{white-space:nowrap}
@@ -242,6 +242,20 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:899px){.hero.cover:before{background:color-mix(in srgb,var(--brand-dark) 84%,transparent)}}
 @media(min-width:900px){.hero.flip .wrap{grid-template-columns:.95fr 1.05fr}.hero.flip .hero-media{order:-1}.hero.flip .badge{left:auto;right:-30px}}
 .hero.flip .hero-media>img{border-radius:24px 120px 24px 24px}
+
+/* key facts strip: hero.panel moved under a photo hero (opt-in with hero.panel_strip) */
+.kfacts{padding:44px 0;background:linear-gradient(155deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff}
+.kfacts .wrap{display:grid;gap:22px}
+.kf-k{display:block;font:700 .74rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-bottom:10px}
+.kfacts h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.kf-f{margin-top:10px;font-size:.92rem;opacity:.85}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kf li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;min-width:0}
+.kf li svg{flex:none;margin-top:2px;color:var(--accent)}
+.kf li b{display:block;font-family:var(--display);font-size:1rem}
+.kf li span{display:block;font-size:.88rem;opacity:.88;line-height:1.45;margin-top:2px}
+@media(min-width:700px){.kf{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.kfacts .wrap{grid-template-columns:.8fr 2.2fr;align-items:center;gap:40px}.kf{grid-template-columns:repeat(4,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "G&J Whittaker Limited Electrical Contractors", "description": "Warrington based, family owned electricians established since 1971. NICEIC approved contractor & domestic installer, genuine 24 hour emergency call out. Call 01925 600833 or 07710 927007.", "telephone": "+44 1925 600833", "email": "sales@gjwhittakerelectrical.co.uk", "url": "https://www.gjwhittakerelectrical.co.uk/", "address": {"@type": "PostalAddress", "streetAddress": "107 Grappenhall Road, Stockton Heath", "addressLocality": "Warrington", "addressRegion": "Cheshire", "postalCode": "WA4 2AU", "addressCountry": "GB"}, "areaServed": "Warrington, Cheshire", "foundingDate": "1971", "knowsAbout": ["Rewiring", "Fire alarms", "CCTV", "PAT testing", "Periodic inspection"]}</script>
 </head>
@@ -278,14 +292,21 @@ a[href^="tel:"]{white-space:nowrap}
   </div>
   <div class="hero-media">
    
-   <div class="hpanel"><span class="hp-k">Family owned since 1971</span><h2 class="hp-t">Domestic · commercial · industrial</h2>
-    <ul><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><div><b>Genuine 24 hour call out</b><span>Emergency electrician call out system.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg><div><b>NICEIC approved</b><span>Approved contractor &amp; domestic installer.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><div><b>5 qualified electricians</b><span>Each with their own fully equipped vehicle.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><div><b>Part P</b><span>Part P approval for work in your home.</span></div></li></ul>
-    <p class="hp-f">Emergencies: call Gordon on 07710 927007</p></div>
+   <img src="assets/img/hero.jpg" alt="Stock photo: an engineer testing equipment in a switchgear room" width="900" height="740" fetchpriority="high">
    
    
   </div>
  </div>
 </section>
+
+
+<section class="kfacts" aria-labelledby="h-kfacts">
+ <div class="wrap">
+  <div class="kf-head"><span class="kf-k">Family owned since 1971</span><h2 id="h-kfacts">Domestic · commercial · industrial</h2><p class="kf-f">Emergencies: call Gordon on 07710 927007</p></div>
+  <ul class="kf"><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><div><b>Genuine 24 hour call out</b><span>Emergency electrician call out system.</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg><div><b>NICEIC approved</b><span>Approved contractor &amp; domestic installer.</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><div><b>5 qualified electricians</b><span>Each with their own fully equipped vehicle.</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><div><b>Part P</b><span>Part P approval for work in your home.</span></div></li></ul>
+ </div>
+</section>
+
 
 
 <section class="strip" aria-label="At a glance">
@@ -390,7 +411,7 @@ a[href^="tel:"]{white-space:nowrap}
  <div class="wrap">
   <div><b>G&amp;J Whittaker Limited Electrical Contractors</b><br>107 Grappenhall Road, Stockton Heath, Warrington, WA4 2AU<br><a href="tel:+441925600833">01925 600833</a> · <a href="mailto:sales@gjwhittakerelectrical.co.uk">sales@gjwhittakerelectrical.co.uk</a></div>
   <div>© 2026 G&amp;J Whittaker Limited Electrical Contractors</div>
-  <p class="concept">Concept redesign by <a href="https://dalestreetdigital.com" rel="noopener">Dale Street Digital</a> — a sample for G&amp;J Whittaker Limited Electrical Contractors, not the live website. Copy from gjwhittakerelectrical.co.uk. Registered office: 107 Grappenhall Road, Stockton Heath, Warrington WA4 2AU.</p>
+  <p class="concept">Concept redesign by <a href="https://dalestreetdigital.com" rel="noopener">Dale Street Digital</a> — a sample for G&amp;J Whittaker Limited Electrical Contractors, not the live website. Copy from gjwhittakerelectrical.co.uk. Registered office: 107 Grappenhall Road, Stockton Heath, Warrington WA4 2AU. Hero stock photo: “Systems testing in the service switchgear room of a power substation located in Queens. (CS179, 08-13-2018) (44048210052)” by MTA Capital Construction Mega Projects, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Systems_testing_in_the_service_switchgear_room_of_a_power_substation_located_in_Queens._(CS179,_08-13-2018)_(44048210052).jpg) – stock photo, not the business.</p>
  </div>
 </footer>
 

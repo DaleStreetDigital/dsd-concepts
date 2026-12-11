@@ -9,7 +9,7 @@
 <meta property="og:title" content="South Cheshire Roofing | Roofers – flat roofs, repairs &amp; guttering">
 <meta property="og:description" content="South Cheshire Roofing: a well established roofing company with over 40 years’ experience and thousands of delighted customers. Fully guaranteed work and no-obligation free estimates.">
 <meta property="og:type" content="website">
-
+<meta property="og:image" content="assets/img/hero.jpg">
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="robots" content="noindex">
@@ -198,7 +198,7 @@ section{padding:72px 0}
 .mbar .btn{padding:15px 10px;font-size:1rem}
 @media(min-width:900px){.mbar{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-:root{--brand:#4338ca;--brand-dark:#1e1b4b;--accent:#fbbf24;--accent-ink:#1e1b4b;--hero-bg:#1e1b4b;}.brand{font-size:1.25rem}.brand b{font-weight:800}.hero{background:linear-gradient(150deg,#1e1b4b 0%,#312e81 100%)}html,body{overflow-x:hidden}#contact *{min-width:0}.cinfo a{overflow-wrap:anywhere}
+:root{--brand:#4338ca;--brand-dark:#1e1b4b;--accent:#fbbf24;--accent-ink:#1e1b4b;--hero-bg:#1e1b4b;}.brand{font-size:1.25rem}.brand b{font-weight:800}.hero{background:linear-gradient(150deg,#1e1b4b 0%,#312e81 100%)}html,body{overflow-x:hidden}#contact *{min-width:0}.cinfo a{overflow-wrap:anywhere}.concept{overflow-wrap:anywhere}
 @media(min-width:900px){.gal.c3{grid-template-columns:repeat(3,1fr)}}
 h1,h2,h3{text-wrap:balance}
 a[href^="tel:"]{white-space:nowrap}
@@ -242,6 +242,20 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:899px){.hero.cover:before{background:color-mix(in srgb,var(--brand-dark) 84%,transparent)}}
 @media(min-width:900px){.hero.flip .wrap{grid-template-columns:.95fr 1.05fr}.hero.flip .hero-media{order:-1}.hero.flip .badge{left:auto;right:-30px}}
 .hero.flip .hero-media>img{border-radius:24px 120px 24px 24px}
+
+/* key facts strip: hero.panel moved under a photo hero (opt-in with hero.panel_strip) */
+.kfacts{padding:44px 0;background:linear-gradient(155deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff}
+.kfacts .wrap{display:grid;gap:22px}
+.kf-k{display:block;font:700 .74rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-bottom:10px}
+.kfacts h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.kf-f{margin-top:10px;font-size:.92rem;opacity:.85}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kf li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;min-width:0}
+.kf li svg{flex:none;margin-top:2px;color:var(--accent)}
+.kf li b{display:block;font-family:var(--display);font-size:1rem}
+.kf li span{display:block;font-size:.88rem;opacity:.88;line-height:1.45;margin-top:2px}
+@media(min-width:700px){.kf{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.kfacts .wrap{grid-template-columns:.8fr 2.2fr;align-items:center;gap:40px}.kf{grid-template-columns:repeat(4,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "RoofingContractor", "name": "South Cheshire Roofing", "description": "South Cheshire Roofing: a well established roofing company with over 40 years’ experience and thousands of delighted customers. Fully guaranteed work and no-obligation free estimates.", "telephone": "+44 1925 753142", "email": "info@southcheshireroofing.net", "url": "https://www.southcheshireroofing.net/", "address": {"@type": "PostalAddress", "addressLocality": "Lymm", "addressRegion": "Cheshire", "addressCountry": "GB"}, "areaServed": "South Cheshire and Warrington", "knowsAbout": ["Flat roofing", "Roof repairs", "Tile replacement", "Velux windows", "Chimney rebuilds", "Fascias and soffits", "Guttering", "Lead work"]}</script>
 </head>
@@ -278,14 +292,21 @@ a[href^="tel:"]{white-space:nowrap}
   </div>
   <div class="hero-media">
    
-   <div class="hpanel"><span class="hp-k">Taking roofing to new heights</span><h2 class="hp-t">All types of roofing work</h2>
-    <ul><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg><div><b>Flat roofing specialists</b><span>Plus full roofing and roof repairs.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><div><b>Tiles, chimneys &amp; lead</b><span>Tile replacement, chimney rebuilds, re-pointing and lead work.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></svg><div><b>Fascias, soffits &amp; guttering</b><span>Installation, repair, gutter and drain cleaning.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><div><b>Loft &amp; Velux windows</b><span>Fitting and repairing.</span></div></li></ul>
-    <p class="hp-f">No-obligation FREE estimates</p></div>
+   <img src="assets/img/hero.jpg" alt="Stock photo: a roofer in a hard hat laying slates on a pitched roof" width="900" height="740" fetchpriority="high">
    
    
   </div>
  </div>
 </section>
+
+
+<section class="kfacts" aria-labelledby="h-kfacts">
+ <div class="wrap">
+  <div class="kf-head"><span class="kf-k">Taking roofing to new heights</span><h2 id="h-kfacts">All types of roofing work</h2><p class="kf-f">No-obligation FREE estimates</p></div>
+  <ul class="kf"><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg><div><b>Flat roofing specialists</b><span>Plus full roofing and roof repairs.</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><div><b>Tiles, chimneys &amp; lead</b><span>Tile replacement, chimney rebuilds, re-pointing and lead work.</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></svg><div><b>Fascias, soffits &amp; guttering</b><span>Installation, repair, gutter and drain cleaning.</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><div><b>Loft &amp; Velux windows</b><span>Fitting and repairing.</span></div></li></ul>
+ </div>
+</section>
+
 
 
 <section class="strip" aria-label="At a glance">
@@ -388,7 +409,7 @@ a[href^="tel:"]{white-space:nowrap}
  <div class="wrap">
   <div><b>South Cheshire Roofing</b><br>Lymm<br><a href="tel:+441925753142">01925 753142</a> · <a href="mailto:info@southcheshireroofing.net">info@southcheshireroofing.net</a></div>
   <div>© 2026 South Cheshire Roofing</div>
-  <p class="concept">Concept redesign by <a href="https://dalestreetdigital.com" rel="noopener">Dale Street Digital</a> — a sample for South Cheshire Roofing, not the live website. Copy from southcheshireroofing.net.</p>
+  <p class="concept">Concept redesign by <a href="https://dalestreetdigital.com" rel="noopener">Dale Street Digital</a> — a sample for South Cheshire Roofing, not the live website. Copy from southcheshireroofing.net. Hero stock photo: “Welsh slate roofing - Halifax” by Crownbuild, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Welsh_slate_roofing_-_Halifax.jpg) – stock photo, not the business.</p>
  </div>
 </footer>
 

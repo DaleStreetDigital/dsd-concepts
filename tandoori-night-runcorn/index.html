@@ -9,7 +9,7 @@
 <meta property="og:title" content="Tandoori Night Runcorn | Indian restaurant &amp; takeaway, 19 High Street">
 <meta property="og:description" content="Family run Indian restaurant on Runcorn High Street with 50 years of catering experience. Fully licensed bar, free rear car park, home delivery in Runcorn. Call 01928 577440 or 01928 573903.">
 <meta property="og:type" content="website">
-
+<meta property="og:image" content="assets/img/hero.jpg">
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="robots" content="noindex">
@@ -198,7 +198,7 @@ section{padding:72px 0}
 .mbar .btn{padding:15px 10px;font-size:1rem}
 @media(min-width:900px){.mbar{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-:root{--brand:#0f5257;--brand-dark:#062b2e;--accent:#f4a259;--accent-ink:#062b2e;--hero-bg:linear-gradient(165deg,#fdf6ec 0%,#ffffff 70%);}.brand{font-size:1.25rem}.brand b{font-weight:800}.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:700}.gallery img{border-radius:16px}html,body{overflow-x:hidden}#contact *{min-width:0}.cinfo a{overflow-wrap:anywhere}
+:root{--brand:#0f5257;--brand-dark:#062b2e;--accent:#f4a259;--accent-ink:#062b2e;--hero-bg:linear-gradient(165deg,#fdf6ec 0%,#ffffff 70%);}.brand{font-size:1.25rem}.brand b{font-weight:800}.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:700}.gallery img{border-radius:16px}html,body{overflow-x:hidden}#contact *{min-width:0}.cinfo a{overflow-wrap:anywhere}.concept{overflow-wrap:anywhere}
 @media(min-width:900px){.gal.c3{grid-template-columns:repeat(3,1fr)}}
 h1,h2,h3{text-wrap:balance}
 a[href^="tel:"]{white-space:nowrap}
@@ -242,6 +242,20 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:899px){.hero.cover:before{background:color-mix(in srgb,var(--brand-dark) 84%,transparent)}}
 @media(min-width:900px){.hero.flip .wrap{grid-template-columns:.95fr 1.05fr}.hero.flip .hero-media{order:-1}.hero.flip .badge{left:auto;right:-30px}}
 .hero.flip .hero-media>img{border-radius:24px 120px 24px 24px}
+
+/* key facts strip: hero.panel moved under a photo hero (opt-in with hero.panel_strip) */
+.kfacts{padding:44px 0;background:linear-gradient(155deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff}
+.kfacts .wrap{display:grid;gap:22px}
+.kf-k{display:block;font:700 .74rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-bottom:10px}
+.kfacts h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.kf-f{margin-top:10px;font-size:.92rem;opacity:.85}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kf li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;min-width:0}
+.kf li svg{flex:none;margin-top:2px;color:var(--accent)}
+.kf li b{display:block;font-family:var(--display);font-size:1rem}
+.kf li span{display:block;font-size:.88rem;opacity:.88;line-height:1.45;margin-top:2px}
+@media(min-width:700px){.kf{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.kfacts .wrap{grid-template-columns:.8fr 2.2fr;align-items:center;gap:40px}.kf{grid-template-columns:repeat(4,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Tandoori Night Indian Restaurant", "description": "Family run Indian restaurant on Runcorn High Street with 50 years of catering experience. Fully licensed bar, free rear car park, home delivery in Runcorn. Call 01928 577440 or 01928 573903.", "telephone": "+44 1928 577440", "email": "management.tandoorinight@gmail.com", "url": "https://www.tandoorinightruncorn.com/", "address": {"@type": "PostalAddress", "streetAddress": "19 High Street", "addressLocality": "Runcorn", "addressRegion": "Cheshire", "postalCode": "WA7 1AP", "addressCountry": "GB"}, "areaServed": "Runcorn", "knowsAbout": ["Indian food", "Takeaway", "Home delivery"]}</script>
 </head>
@@ -278,14 +292,21 @@ a[href^="tel:"]{white-space:nowrap}
   </div>
   <div class="hero-media">
    
-   <div class="hpanel"><span class="hp-k">Restaurant features</span><h2 class="hp-t">Dine in, take away or delivery</h2>
-    <ul><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><div><b>Family run</b><span>50 years of catering experience.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg><div><b>Fully licensed bar</b><span>And air conditioned, seating approx 50.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><div><b>Home delivery</b><span>Local delivery within Runcorn.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></svg><div><b>Free rear car park</b><span>Plus disability access and high chairs on request.</span></div></li></ul>
-    <p class="hp-f">Sun–Thurs 5:00pm–10:00pm · Fri &amp; Sat 5:00pm–11:00pm</p></div>
+   <img src="assets/img/hero.jpg" alt="Stock photo: an overhead spread of Indian dishes – grilled chicken, kebabs, naan, dal and chutneys" width="900" height="740" fetchpriority="high">
    
    
   </div>
  </div>
 </section>
+
+
+<section class="kfacts" aria-labelledby="h-kfacts">
+ <div class="wrap">
+  <div class="kf-head"><span class="kf-k">Restaurant features</span><h2 id="h-kfacts">Dine in, take away or delivery</h2><p class="kf-f">Sun–Thurs 5:00pm–10:00pm · Fri &amp; Sat 5:00pm–11:00pm</p></div>
+  <ul class="kf"><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><div><b>Family run</b><span>50 years of catering experience.</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg><div><b>Fully licensed bar</b><span>And air conditioned, seating approx 50.</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><div><b>Home delivery</b><span>Local delivery within Runcorn.</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></svg><div><b>Free rear car park</b><span>Plus disability access and high chairs on request.</span></div></li></ul>
+ </div>
+</section>
+
 
 
 <section class="strip" aria-label="At a glance">
@@ -387,7 +408,7 @@ a[href^="tel:"]{white-space:nowrap}
  <div class="wrap">
   <div><b>Tandoori Night Indian Restaurant</b><br>19 High Street, Runcorn, WA7 1AP<br><a href="tel:+441928577440">01928 577440</a> · <a href="mailto:management.tandoorinight@gmail.com">management.tandoorinight@gmail.com</a></div>
   <div>© 2026 Tandoori Night Indian Restaurant</div>
-  <p class="concept">Concept redesign by <a href="https://dalestreetdigital.com" rel="noopener">Dale Street Digital</a> — a sample for Tandoori Night Indian Restaurant, not the live website. Photos of the restaurant and copy from tandoorinightruncorn.com (photos enlarged for screen).</p>
+  <p class="concept">Concept redesign by <a href="https://dalestreetdigital.com" rel="noopener">Dale Street Digital</a> — a sample for Tandoori Night Indian Restaurant, not the live website. Photos of the restaurant and copy from tandoorinightruncorn.com (photos enlarged for screen). Hero stock photo: “New Punjab Club food spread” by Hongkongfoodlover123, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:New_Punjab_Club_food_spread.jpg) – stock photo, not the business.</p>
  </div>
 </footer>
 

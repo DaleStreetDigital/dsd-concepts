@@ -9,7 +9,7 @@
 <meta property="og:title" content="Chris Mercier Dental Practice | Cosmetic &amp; general dentist, Rodney Street, Liverpool">
 <meta property="og:description" content="Dental care in a relaxed and friendly atmosphere on Rodney Street, Liverpool: teeth whitening, smile makeovers, veneers, implants, Invisalign, crowns, bridges and more. Call 0151 709 7948.">
 <meta property="og:type" content="website">
-
+<meta property="og:image" content="assets/img/hero.jpg">
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="robots" content="noindex">
@@ -198,7 +198,7 @@ section{padding:72px 0}
 .mbar .btn{padding:15px 10px;font-size:1rem}
 @media(min-width:900px){.mbar{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-:root{--brand:#0d7a6f;--brand-dark:#063a35;--accent:#ffcf99;--accent-ink:#063a35;--hero-bg:linear-gradient(160deg,#ecf8f5 0%,#ffffff 60%);}.brand{font-size:1.25rem}.brand b{font-weight:800}.hero h1{letter-spacing:-.025em}.stars{display:none}html,body{overflow-x:hidden}#contact *{min-width:0}.cinfo a{overflow-wrap:anywhere}
+:root{--brand:#0d7a6f;--brand-dark:#063a35;--accent:#ffcf99;--accent-ink:#063a35;--hero-bg:linear-gradient(160deg,#ecf8f5 0%,#ffffff 60%);}.brand{font-size:1.25rem}.brand b{font-weight:800}.hero h1{letter-spacing:-.025em}.stars{display:none}html,body{overflow-x:hidden}#contact *{min-width:0}.cinfo a{overflow-wrap:anywhere}.concept{overflow-wrap:anywhere}@media(max-width:899px){.hero .wrap{display:flex;flex-direction:column;align-items:stretch;gap:0}.hero .wrap>div:first-child{display:contents}.hero .eyebrow{align-self:flex-start}.hero .wrap>div:first-child>*{order:1}.hero-media{order:2;margin-top:24px}.hero .wrap>div:first-child>.sub,.hero .wrap>div:first-child>.cta-row,.hero .wrap>div:first-child>.chips{order:3}.hero .sub{margin-top:24px}}
 @media(min-width:900px){.gal.c3{grid-template-columns:repeat(3,1fr)}}
 h1,h2,h3{text-wrap:balance}
 a[href^="tel:"]{white-space:nowrap}
@@ -242,6 +242,20 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:899px){.hero.cover:before{background:color-mix(in srgb,var(--brand-dark) 84%,transparent)}}
 @media(min-width:900px){.hero.flip .wrap{grid-template-columns:.95fr 1.05fr}.hero.flip .hero-media{order:-1}.hero.flip .badge{left:auto;right:-30px}}
 .hero.flip .hero-media>img{border-radius:24px 120px 24px 24px}
+
+/* key facts strip: hero.panel moved under a photo hero (opt-in with hero.panel_strip) */
+.kfacts{padding:44px 0;background:linear-gradient(155deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff}
+.kfacts .wrap{display:grid;gap:22px}
+.kf-k{display:block;font:700 .74rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-bottom:10px}
+.kfacts h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.kf-f{margin-top:10px;font-size:.92rem;opacity:.85}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kf li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;min-width:0}
+.kf li svg{flex:none;margin-top:2px;color:var(--accent)}
+.kf li b{display:block;font-family:var(--display);font-size:1rem}
+.kf li span{display:block;font-size:.88rem;opacity:.88;line-height:1.45;margin-top:2px}
+@media(min-width:700px){.kf{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.kfacts .wrap{grid-template-columns:.8fr 2.2fr;align-items:center;gap:40px}.kf{grid-template-columns:repeat(4,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dentist", "name": "Chris Mercier Dental Practice", "description": "Dental care in a relaxed and friendly atmosphere on Rodney Street, Liverpool: teeth whitening, smile makeovers, veneers, implants, Invisalign, crowns, bridges and more. Call 0151 709 7948.", "telephone": "+44 151 709 7948", "email": "info@chrismercierdentalpractice.co.uk", "url": "https://www.chrismercierdentalpractice.co.uk/", "address": {"@type": "PostalAddress", "streetAddress": "45a Rodney Street", "addressLocality": "Liverpool", "addressRegion": "Merseyside", "postalCode": "L1 9EW", "addressCountry": "GB"}, "areaServed": "Liverpool", "knowsAbout": ["Teeth whitening", "Veneers", "Dental implants", "Invisalign", "Smile makeovers"]}</script>
 </head>
@@ -278,14 +292,14 @@ a[href^="tel:"]{white-space:nowrap}
   </div>
   <div class="hero-media">
    
-   <div class="hpanel"><span class="hp-k">Mon–Fri 9.00am–5.30pm</span><h2 class="hp-t">Make an appointment</h2>
-    <ul><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><div><b>Call 0151 709 7948</b><span>One of our friendly staff can help with any of your queries.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><b>Need to be seen urgently?</b><span>If treatment is required we will do our best to arrange it within 24 hours.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><div><b>Can’t make those hours?</b><span>Alternative arrangements can be made around work commitments.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><div><b>GDC registered</b><span>We adhere to the General Dental Council’s rules and regulations.</span></div></li></ul>
-    </div>
+   <img src="assets/img/hero.jpg" alt="Stock photo: a woman smiling broadly outdoors, showing bright, healthy white teeth" width="900" height="740" fetchpriority="high">
    
    
   </div>
  </div>
 </section>
+
+
 
 
 <section class="strip" aria-label="At a glance">
@@ -332,7 +346,7 @@ a[href^="tel:"]{white-space:nowrap}
    <h2 id="h-why">We work WITH you</h2>
    <p style="color:var(--muted);margin-top:16px;font-size:1.08rem">For us to achieve what you want, we need your help – so everything is explained and nothing is rushed.</p>
    <ul class="checks">
-    <li><span class="tick"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Relaxed and friendly</b><span>We want to make your experience with us as pleasant as possible.</span></div></li><li><span class="tick"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Nervous patients</b><span>Many patients feel nervous and anxious – The Wand is one of the ways we help.</span></div></li><li><span class="tick"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Emergencies</b><span>Call as early as possible for same-day help; out of hours, phone the practice and help will be available.</span></div></li><li><span class="tick"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>0% dental finance</b><span>We understand the cost of treatment can be scary, so we offer a range of finance products.</span></div></li>
+    <li><span class="tick"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Relaxed and friendly</b><span>We want to make your experience with us as pleasant as possible.</span></div></li><li><span class="tick"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Nervous patients</b><span>Many patients feel nervous and anxious – The Wand is one of the ways we help.</span></div></li><li><span class="tick"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Emergencies</b><span>Call as early as possible for same-day help; out of hours, phone the practice and help will be available.</span></div></li><li><span class="tick"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>0% dental finance</b><span>We understand the cost of treatment can be scary, so we offer a range of finance products.</span></div></li><li><span class="tick"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Need to be seen urgently?</b><span>If treatment is required we will do our best to arrange it within 24 hours.</span></div></li><li><span class="tick"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Can’t make those hours?</b><span>Alternative arrangements can be made around work commitments.</span></div></li><li><span class="tick"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>GDC registered</b><span>We adhere to the General Dental Council’s rules and regulations.</span></div></li>
    </ul>
   </div>
   
@@ -436,7 +450,7 @@ a[href^="tel:"]{white-space:nowrap}
  <div class="wrap">
   <div><b>Chris Mercier Dental Practice</b><br>45a Rodney Street, Liverpool, L1 9EW<br><a href="tel:+441517097948">0151 709 7948</a> · <a href="mailto:info@chrismercierdentalpractice.co.uk">info@chrismercierdentalpractice.co.uk</a></div>
   <div>© 2026 Chris Mercier Dental Practice</div>
-  <p class="concept">Concept redesign by <a href="https://dalestreetdigital.com" rel="noopener">Dale Street Digital</a> — a sample for Chris Mercier Dental Practice, not the live website. Copy and patient testimonials from chrismercierdentalpractice.co.uk.</p>
+  <p class="concept">Concept redesign by <a href="https://dalestreetdigital.com" rel="noopener">Dale Street Digital</a> — a sample for Chris Mercier Dental Practice, not the live website. Copy and patient testimonials from chrismercierdentalpractice.co.uk. Hero: “Smiling Woman” by Matt Moloney via StockSnap (CC0, https://stocksnap.io/photo/smiling-woman-W6GFOSFAXA) – stock photo, not a patient or member of staff.</p>
  </div>
 </footer>
 

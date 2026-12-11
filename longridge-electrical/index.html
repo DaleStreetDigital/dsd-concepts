@@ -9,7 +9,7 @@
 <meta property="og:title" content="Longridge Electrical Services &amp; Lighting | Electrician &amp; electrical shop, Longridge">
 <meta property="og:description" content="Your local electrical contractor and retail shop on Berry Lane, Longridge: rewires, sockets, security lighting, inspection &amp; testing, lighting, small appliances and repairs. ELECSA Part P registered. 24hr emergency call-out.">
 <meta property="og:type" content="website">
-
+<meta property="og:image" content="assets/img/hero.jpg">
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="robots" content="noindex">
@@ -198,7 +198,7 @@ section{padding:72px 0}
 .mbar .btn{padding:15px 10px;font-size:1rem}
 @media(min-width:900px){.mbar{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-:root{--brand:#15803d;--brand-dark:#052e16;--accent:#fde047;--accent-ink:#052e16;--hero-bg:#052e16;}.brand{font-size:1.25rem}.brand b{font-weight:800}.hero{background:linear-gradient(160deg,#052e16 0%,#14532d 100%)}html,body{overflow-x:hidden}#contact *{min-width:0}.cinfo a{overflow-wrap:anywhere}
+:root{--brand:#15803d;--brand-dark:#052e16;--accent:#fde047;--accent-ink:#052e16;--hero-bg:#052e16;}.brand{font-size:1.25rem}.brand b{font-weight:800}.hero{background:linear-gradient(160deg,#052e16 0%,#14532d 100%)}html,body{overflow-x:hidden}#contact *{min-width:0}.cinfo a{overflow-wrap:anywhere}.concept{overflow-wrap:anywhere}
 @media(min-width:900px){.gal.c3{grid-template-columns:repeat(3,1fr)}}
 h1,h2,h3{text-wrap:balance}
 a[href^="tel:"]{white-space:nowrap}
@@ -242,6 +242,20 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:899px){.hero.cover:before{background:color-mix(in srgb,var(--brand-dark) 84%,transparent)}}
 @media(min-width:900px){.hero.flip .wrap{grid-template-columns:.95fr 1.05fr}.hero.flip .hero-media{order:-1}.hero.flip .badge{left:auto;right:-30px}}
 .hero.flip .hero-media>img{border-radius:24px 120px 24px 24px}
+
+/* key facts strip: hero.panel moved under a photo hero (opt-in with hero.panel_strip) */
+.kfacts{padding:44px 0;background:linear-gradient(155deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff}
+.kfacts .wrap{display:grid;gap:22px}
+.kf-k{display:block;font:700 .74rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-bottom:10px}
+.kfacts h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.kf-f{margin-top:10px;font-size:.92rem;opacity:.85}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kf li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;min-width:0}
+.kf li svg{flex:none;margin-top:2px;color:var(--accent)}
+.kf li b{display:block;font-family:var(--display);font-size:1rem}
+.kf li span{display:block;font-size:.88rem;opacity:.88;line-height:1.45;margin-top:2px}
+@media(min-width:700px){.kf{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.kfacts .wrap{grid-template-columns:.8fr 2.2fr;align-items:center;gap:40px}.kf{grid-template-columns:repeat(4,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "Longridge Electrical Services & Lighting", "description": "Your local electrical contractor and retail shop on Berry Lane, Longridge: rewires, sockets, security lighting, inspection & testing, lighting, small appliances and repairs. ELECSA Part P registered. 24hr emergency call-out.", "telephone": "+44 1772 783837", "email": "sales@longridge-electrical.co.uk", "url": "https://www.longridge-electrical.co.uk/", "address": {"@type": "PostalAddress", "streetAddress": "36 Berry Lane, Longridge", "addressLocality": "Preston", "addressRegion": "Lancashire", "addressCountry": "GB"}, "areaServed": "Longridge and Preston", "knowsAbout": ["Rewires", "Security lighting", "Burglar alarms", "Inspection and testing", "Lighting", "Small appliance repair"]}</script>
 </head>
@@ -278,14 +292,21 @@ a[href^="tel:"]{white-space:nowrap}
   </div>
   <div class="hero-media">
    
-   <div class="hpanel"><span class="hp-k">Retail shop · 36 Berry Lane</span><h2 class="hp-t">Pop in for friendly advice</h2>
-    <ul><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><div><b>Lighting &amp; bulbs</b><span>We stock most types of light bulbs; lighting by Endon, Searchlight, Servilite, Ring, Eterna and many others.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg><div><b>Small appliances</b><span>Kettles, toasters, irons, cookware, hair care, shavers and more.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg><div><b>Approved cleaner stockists</b><span>SEBO, Numatic, Miele and Panasonic.</span></div></li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.77 3.77z"/></svg><div><b>Repairs on the premises</b><span>Hoovers, lamps, hedgecutters and more.</span></div></li></ul>
-    <p class="hp-f">Tel (01772) 783837</p></div>
+   <img src="assets/img/hero.jpg" alt="Stock photo: glowing lamps on display shelves" width="900" height="740" fetchpriority="high">
    
    
   </div>
  </div>
 </section>
+
+
+<section class="kfacts" aria-labelledby="h-kfacts">
+ <div class="wrap">
+  <div class="kf-head"><span class="kf-k">Retail shop · 36 Berry Lane</span><h2 id="h-kfacts">Pop in for friendly advice</h2><p class="kf-f">Tel (01772) 783837</p></div>
+  <ul class="kf"><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><div><b>Lighting &amp; bulbs</b><span>We stock most types of light bulbs; lighting by Endon, Searchlight, Servilite, Ring, Eterna and many others.</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg><div><b>Small appliances</b><span>Kettles, toasters, irons, cookware, hair care, shavers and more.</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg><div><b>Approved cleaner stockists</b><span>SEBO, Numatic, Miele and Panasonic.</span></div></li><li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.77 3.77z"/></svg><div><b>Repairs on the premises</b><span>Hoovers, lamps, hedgecutters and more.</span></div></li></ul>
+ </div>
+</section>
+
 
 
 <section class="strip" aria-label="At a glance">
@@ -388,7 +409,7 @@ a[href^="tel:"]{white-space:nowrap}
  <div class="wrap">
   <div><b>Longridge Electrical Services &amp; Lighting</b><br>36 Berry Lane, Longridge, Preston<br><a href="tel:+441772783837">01772 783837</a> · <a href="mailto:sales@longridge-electrical.co.uk">sales@longridge-electrical.co.uk</a></div>
   <div>© 2026 Longridge Electrical Services &amp; Lighting</div>
-  <p class="concept">Concept redesign by <a href="https://dalestreetdigital.com" rel="noopener">Dale Street Digital</a> — a sample for Longridge Electrical Services &amp; Lighting, not the live website. Copy from longridge-electrical.co.uk.</p>
+  <p class="concept">Concept redesign by <a href="https://dalestreetdigital.com" rel="noopener">Dale Street Digital</a> — a sample for Longridge Electrical Services &amp; Lighting, not the live website. Copy from longridge-electrical.co.uk. Hero stock photo: “HK CWB Park Lane basement shop IKEA lighting 6 lamps Dec-2015 DSC” by Hoilnawoms, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:HK_CWB_Park_Lane_basement_shop_IKEA_lighting_6_lamps_Dec-2015_DSC.JPG) – stock photo, not the business.</p>
  </div>
 </footer>
 
