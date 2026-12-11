@@ -242,6 +242,20 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:899px){.hero.cover:before{background:color-mix(in srgb,var(--brand-dark) 84%,transparent)}}
 @media(min-width:900px){.hero.flip .wrap{grid-template-columns:.95fr 1.05fr}.hero.flip .hero-media{order:-1}.hero.flip .badge{left:auto;right:-30px}}
 .hero.flip .hero-media>img{border-radius:24px 120px 24px 24px}
+
+/* key facts strip: hero.panel moved under a photo hero (opt-in with hero.panel_strip) */
+.kfacts{padding:44px 0;background:linear-gradient(155deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff}
+.kfacts .wrap{display:grid;gap:22px}
+.kf-k{display:block;font:700 .74rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-bottom:10px}
+.kfacts h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.kf-f{margin-top:10px;font-size:.92rem;opacity:.85}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kf li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;min-width:0}
+.kf li svg{flex:none;margin-top:2px;color:var(--accent)}
+.kf li b{display:block;font-family:var(--display);font-size:1rem}
+.kf li span{display:block;font-size:.88rem;opacity:.88;line-height:1.45;margin-top:2px}
+@media(min-width:700px){.kf{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.kfacts .wrap{grid-template-columns:.8fr 2.2fr;align-items:center;gap:40px}.kf{grid-template-columns:repeat(4,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Bespoke Bathrooms & Kitchens", "description": "Family run bathroom and kitchen design and installation company in Liverpool: showroom in Maghull, choice from over 100 UK suppliers, free measuring and callout, CAD designs and full installation by our own engineers.", "telephone": "+44 151 520 1953", "email": "bespokebathrooms@btconnect.com", "url": "https://www.bespoke-bathrooms.co.uk/", "address": {"@type": "PostalAddress", "streetAddress": "Unit 1A, 100 Northway, Maghull", "addressLocality": "Liverpool", "addressRegion": "Merseyside", "postalCode": "L31 2HA", "addressCountry": "GB"}, "areaServed": "Liverpool, Wirral and the North West", "openingHours": ["Mo-Sa 09:00-17:00"], "knowsAbout": ["Bathroom design", "Bathroom installation", "Wet rooms", "Kitchens", "Tiling", "Underfloor heating"]}</script>
 </head>
@@ -279,6 +293,8 @@ a[href^="tel:"]{white-space:nowrap}
   <div class="cover-badge"><div class="big">100+</div><div class="sm"><b>UK suppliers</b>to choose from in our showroom</div></div>
  </div>
 </section>
+
+
 
 
 <section class="strip" aria-label="At a glance">
@@ -338,19 +354,19 @@ a[href^="tel:"]{white-space:nowrap}
   <div class="grid c3">
    
    <article class="card"><div class="rev">
-    <div class="stars" role="img" aria-label="Customer testimonial"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+    
     <blockquote>“From the store team who helped us plan the project, to the fitters who completed the work, I have never worked with such a professional group of people… The level of quality and attention to detail means that the results are fabulous and totally exceed our expectations.”</blockquote>
     <div class="who"><b>Brian Robbitt</b>Google review</div>
    </div></article>
    
    <article class="card"><div class="rev">
-    <div class="stars" role="img" aria-label="Customer testimonial"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+    
     <blockquote>“We can’t recommend this company highly enough! All staff were friendly and knowledgeable and keen to ensure they provided us with the bathroom we wanted. They even changed the design as the work was progressing to accommodate our revised ideas. Disruption to our home was almost non-existent.”</blockquote>
     <div class="who"><b>Keith Aldis</b>Customer review</div>
    </div></article>
    
    <article class="card"><div class="rev">
-    <div class="stars" role="img" aria-label="Customer testimonial"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+    
     <blockquote>“A fabulous job! I wanted to do more than just update 2 old bathrooms but to make them a feature for the house… Throughout I knew what was happening and when. The guys on the ground were friendly, professional, very courteous and tidy.”</blockquote>
     <div class="who"><b>Dawn Christensen</b>Google review</div>
    </div></article>

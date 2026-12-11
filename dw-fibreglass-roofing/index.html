@@ -198,7 +198,7 @@ section{padding:72px 0}
 .mbar .btn{padding:15px 10px;font-size:1rem}
 @media(min-width:900px){.mbar{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-:root{--brand:#0e7490;--brand-dark:#06222a;--accent:#fde68a;--accent-ink:#06222a;--hero-bg:linear-gradient(160deg,#ecfeff 0%,#ffffff 60%);}.brand{font-size:1.25rem}.brand b{font-weight:800}.concept{overflow-wrap:anywhere}
+:root{--brand:#0e7490;--brand-dark:#06222a;--accent:#fde68a;--accent-ink:#06222a;--hero-bg:linear-gradient(160deg,#ecfeff 0%,#ffffff 60%);}.brand{font-size:1.25rem}.brand b{font-weight:800}.concept{overflow-wrap:anywhere}@media(max-width:899px){.hero{padding-top:18px}.hero-media{order:-1}.hero-media>img{aspect-ratio:16/10}.hero .badge{margin-top:-22px}}
 @media(min-width:900px){.gal.c3{grid-template-columns:repeat(3,1fr)}}
 h1,h2,h3{text-wrap:balance}
 a[href^="tel:"]{white-space:nowrap}
@@ -242,6 +242,20 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:899px){.hero.cover:before{background:color-mix(in srgb,var(--brand-dark) 84%,transparent)}}
 @media(min-width:900px){.hero.flip .wrap{grid-template-columns:.95fr 1.05fr}.hero.flip .hero-media{order:-1}.hero.flip .badge{left:auto;right:-30px}}
 .hero.flip .hero-media>img{border-radius:24px 120px 24px 24px}
+
+/* key facts strip: hero.panel moved under a photo hero (opt-in with hero.panel_strip) */
+.kfacts{padding:44px 0;background:linear-gradient(155deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff}
+.kfacts .wrap{display:grid;gap:22px}
+.kf-k{display:block;font:700 .74rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-bottom:10px}
+.kfacts h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.kf-f{margin-top:10px;font-size:.92rem;opacity:.85}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kf li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;min-width:0}
+.kf li svg{flex:none;margin-top:2px;color:var(--accent)}
+.kf li b{display:block;font-family:var(--display);font-size:1rem}
+.kf li span{display:block;font-size:.88rem;opacity:.88;line-height:1.45;margin-top:2px}
+@media(min-width:700px){.kf{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.kfacts .wrap{grid-template-columns:.8fr 2.2fr;align-items:center;gap:40px}.kf{grid-template-columns:repeat(4,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "RoofingContractor", "name": "D.W. Fibreglass Flat Roofing", "description": "A Lancashire family business installing fibreglass (GRP) flat roofs on garages, extensions, dormers, balconies and outbuildings across Burnley, Pendle and Lancashire. Free, no-obligation quotes.", "telephone": "+44 1282 415173", "email": "salukitick@hotmail.co.uk", "url": "https://www.fglassroofing.com/", "address": {"@type": "PostalAddress", "addressLocality": "Burnley", "addressRegion": "Lancashire", "addressCountry": "GB"}, "areaServed": "Burnley, Pendle, Preston, Blackburn, Accrington and Lancashire", "knowsAbout": ["Fibreglass flat roofs", "GRP roofing", "Balcony roofs", "Garage roofs"]}</script>
 </head>
@@ -284,6 +298,8 @@ a[href^="tel:"]{white-space:nowrap}
   </div>
  </div>
 </section>
+
+
 
 
 <section class="strip" aria-label="At a glance">
@@ -343,13 +359,13 @@ a[href^="tel:"]{white-space:nowrap}
   <div class="grid c2">
    
    <article class="card"><div class="rev">
-    <div class="stars" role="img" aria-label="Customer testimonial"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+    
     <blockquote>“I had a damp patch from an extension which could not be solved by the builders which built the extension originally despite repeated failed attempts at patching up… I was recommended a fibreglass roof as a long term solution and I gave the job to D.W. Fibreglass flat roofing. Darren Whitaker gave me a no nonsense appraisal with quote. The whole process took 2 days for 2x complete fibre glass roofs to be installed. The end result is fantastic, can be walked upon without concern and is maintenance free.”</blockquote>
     <div class="who"><b>John Greenwood</b>Fence</div>
    </div></article>
    
    <article class="card"><div class="rev">
-    <div class="stars" role="img" aria-label="Customer testimonial"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+    
     <blockquote>“I had a small outbuilding with a felt roof. Ivy had gotten underneath the felt, and the building was in a very bad state of repair. D.W.Fibreglass flat roofing gave me a very good quote and did the whole job inside 2 days. The end result is fantastic, and I have now converted the building into my own home gym… no nonsense quality work that is done professionally and efficiently.”</blockquote>
     <div class="who"><b>Amanda Rose</b>Heywood</div>
    </div></article>

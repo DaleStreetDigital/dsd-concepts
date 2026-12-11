@@ -198,7 +198,7 @@ section{padding:72px 0}
 .mbar .btn{padding:15px 10px;font-size:1rem}
 @media(min-width:900px){.mbar{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-:root{--brand:#5c2360;--brand-dark:#33143a;--accent:#e9c9a8;--accent-ink:#33143a;--hero-bg:linear-gradient(160deg,#faf5f7 0%,#ffffff 65%);}.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:700}.sec h2,#why h2,.band h2{font-family:Georgia,"Times New Roman",serif}html,body{overflow-x:hidden}#contact *{min-width:0}.cinfo a{overflow-wrap:anywhere}.brand img{height:46px}.prices{columns:3;column-gap:22px}.pcard{break-inside:avoid;margin:0 0 22px}.pcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px}.pcard h3{margin:0 0 12px;font-family:Georgia,"Times New Roman",serif;font-size:1.2rem;color:var(--brand)}.pcard h4{margin:14px 0 6px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.plist{list-style:none;margin:0;padding:0}.plist li{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:.95rem}.plist li:last-child{border-bottom:0}.plist li span:last-child{font-weight:700;white-space:nowrap;color:var(--brand-dark)}.plist li small{display:block;color:var(--muted);font-size:.82rem;margin-top:2px}.pnote{margin:10px 0 0;font-size:.84rem;color:var(--muted)}.offers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.offer{border-radius:20px;padding:26px;background:linear-gradient(160deg,#5c2360,#33143a);color:#fff;display:flex;flex-direction:column}.offer .op{font:700 2.2rem/1 Georgia,serif;color:var(--accent);margin-bottom:10px}.offer h3{margin:0 0 8px;font-size:1.15rem;color:#fff}.offer p{margin:0;color:rgba(255,255,255,.85)}.brands{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:36px 64px}.brands img{height:64px;width:auto;max-width:100%}.brands .sienna{height:52px;border-radius:8px}@media(max-width:980px){.prices{columns:2}.offers{grid-template-columns:1fr}}@media(max-width:620px){.prices{columns:1}.brands{gap:28px 36px}.brands img{height:52px}}
+:root{--brand:#5c2360;--brand-dark:#33143a;--accent:#e9c9a8;--accent-ink:#33143a;--hero-bg:linear-gradient(160deg,#faf5f7 0%,#ffffff 65%);}.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:700}.sec h2,#why h2,.band h2{font-family:Georgia,"Times New Roman",serif}html,body{overflow-x:hidden}#contact *{min-width:0}.cinfo a{overflow-wrap:anywhere}.brand img{height:46px}.prices{columns:3;column-gap:22px}.pcard{break-inside:avoid;margin:0 0 22px}.pcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px}.pcard h3{margin:0 0 12px;font-family:Georgia,"Times New Roman",serif;font-size:1.2rem;color:var(--brand)}.pcard h4{margin:14px 0 6px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.plist{list-style:none;margin:0;padding:0}.plist li{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:.95rem}.plist li:last-child{border-bottom:0}.plist li span:last-child{font-weight:700;white-space:nowrap;color:var(--brand-dark)}.plist li small{display:block;color:var(--muted);font-size:.82rem;margin-top:2px}.pnote{margin:10px 0 0;font-size:.84rem;color:var(--muted)}.offers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.offer{border-radius:20px;padding:26px;background:linear-gradient(160deg,#5c2360,#33143a);color:#fff;display:flex;flex-direction:column}.offer .op{font:700 2.2rem/1 Georgia,serif;color:var(--accent);margin-bottom:10px}.offer h3{margin:0 0 8px;font-size:1.15rem;color:#fff}.offer p{margin:0;color:rgba(255,255,255,.85)}.brands{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:36px 64px}.brands img{height:64px;width:auto;max-width:100%}.brands .sienna{height:52px;border-radius:8px}@media(max-width:980px){.prices{columns:2}.offers{grid-template-columns:1fr}}@media(max-width:620px){.prices{columns:1}.brands{gap:28px 36px}.brands img{height:52px}}@media(max-width:899px){.hero{padding-top:18px}.hero-media{order:-1}.hero-media>img{aspect-ratio:16/10}.hero .badge{margin-top:-22px}}
 @media(min-width:900px){.gal.c3{grid-template-columns:repeat(3,1fr)}}
 h1,h2,h3{text-wrap:balance}
 a[href^="tel:"]{white-space:nowrap}
@@ -242,6 +242,20 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:899px){.hero.cover:before{background:color-mix(in srgb,var(--brand-dark) 84%,transparent)}}
 @media(min-width:900px){.hero.flip .wrap{grid-template-columns:.95fr 1.05fr}.hero.flip .hero-media{order:-1}.hero.flip .badge{left:auto;right:-30px}}
 .hero.flip .hero-media>img{border-radius:24px 120px 24px 24px}
+
+/* key facts strip: hero.panel moved under a photo hero (opt-in with hero.panel_strip) */
+.kfacts{padding:44px 0;background:linear-gradient(155deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff}
+.kfacts .wrap{display:grid;gap:22px}
+.kf-k{display:block;font:700 .74rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-bottom:10px}
+.kfacts h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.kf-f{margin-top:10px;font-size:.92rem;opacity:.85}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kf li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;min-width:0}
+.kf li svg{flex:none;margin-top:2px;color:var(--accent)}
+.kf li b{display:block;font-family:var(--display);font-size:1rem}
+.kf li span{display:block;font-size:.88rem;opacity:.88;line-height:1.45;margin-top:2px}
+@media(min-width:700px){.kf{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.kfacts .wrap{grid-template-columns:.8fr 2.2fr;align-items:center;gap:40px}.kf{grid-template-columns:repeat(4,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BeautySalon", "name": "Beauty at Heart", "description": "Beauty treatments from head to toe in a welcoming, relaxing salon on Padgate Lane, Warrington – nails, waxing, facials, massage, tanning and more, with 18 years of salon experience.", "telephone": "+44 1925 819565", "email": "lisa@beautyatheartsalon.co.uk", "url": "https://www.beautyatheartsalon.co.uk/", "address": {"@type": "PostalAddress", "streetAddress": "259 Padgate Lane, Padgate", "addressLocality": "Warrington", "addressRegion": "Cheshire", "postalCode": "WA1 3LA", "addressCountry": "GB"}, "areaServed": "Padgate and Warrington", "sameAs": ["https://www.facebook.com/beautyatheartsalon"], "openingHours": ["Tu 09:30-19:00", "We 09:30-15:00", "Th 09:30-19:00", "Fr 09:30-15:00", "Sa 09:00-13:00"], "knowsAbout": ["Nails", "Builder gel", "CND Shellac", "Manicure", "Pedicure", "Spray tanning", "Waxing", "Facials", "Massage"]}</script>
 </head>
@@ -284,6 +298,8 @@ a[href^="tel:"]{white-space:nowrap}
   </div>
  </div>
 </section>
+
+
 
 
 <section class="strip" aria-label="At a glance">

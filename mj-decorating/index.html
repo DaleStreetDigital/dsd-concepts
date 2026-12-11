@@ -198,7 +198,7 @@ section{padding:72px 0}
 .mbar .btn{padding:15px 10px;font-size:1rem}
 @media(min-width:900px){.mbar{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-:root{--brand:#e0211b;--brand-dark:#141414;--accent:#ff4d3d;--accent-ink:#fff;--hero-bg:linear-gradient(180deg,#fff 0%,#faf6f5 100%);}.hdr{background:rgba(18,18,18,.94);border-bottom-color:#2b2b2b}.hdr .brand{color:#fff}.hdr .brand img{height:44px}.nav a{color:#c8c8c8}.nav a:hover{color:#fff}.stars{color:#f5b301}.ba img{aspect-ratio:512/408}.hero.dark{--hero-bg:radial-gradient(900px 480px at 88% 0%,rgba(224,33,27,.35),transparent 60%),#141414}.band{background:#141414}.stats .n{color:#141414}.card .ico,.cinfo .ico{background:#fdecea}.hero h1{letter-spacing:-.03em} .hero-media>img{aspect-ratio:4/3.4}
+:root{--brand:#e0211b;--brand-dark:#141414;--accent:#ff4d3d;--accent-ink:#fff;--hero-bg:linear-gradient(180deg,#fff 0%,#faf6f5 100%);}.hdr{background:rgba(18,18,18,.94);border-bottom-color:#2b2b2b}.hdr .brand{color:#fff}.hdr .brand img{height:44px}.nav a{color:#c8c8c8}.nav a:hover{color:#fff}.stars{color:#f5b301}.ba img{aspect-ratio:512/408}.hero.dark{--hero-bg:radial-gradient(900px 480px at 88% 0%,rgba(224,33,27,.35),transparent 60%),#141414}.band{background:#141414}.stats .n{color:#141414}.card .ico,.cinfo .ico{background:#fdecea}.hero h1{letter-spacing:-.03em} .hero-media>img{aspect-ratio:4/3.4}@media(max-width:899px){.hero{padding-top:18px}.hero-media{order:-1}.hero-media>img{aspect-ratio:16/10}.hero .badge{margin-top:-22px}}
 @media(min-width:900px){.gal.c3{grid-template-columns:repeat(3,1fr)}}
 h1,h2,h3{text-wrap:balance}
 a[href^="tel:"]{white-space:nowrap}
@@ -242,6 +242,20 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:899px){.hero.cover:before{background:color-mix(in srgb,var(--brand-dark) 84%,transparent)}}
 @media(min-width:900px){.hero.flip .wrap{grid-template-columns:.95fr 1.05fr}.hero.flip .hero-media{order:-1}.hero.flip .badge{left:auto;right:-30px}}
 .hero.flip .hero-media>img{border-radius:24px 120px 24px 24px}
+
+/* key facts strip: hero.panel moved under a photo hero (opt-in with hero.panel_strip) */
+.kfacts{padding:44px 0;background:linear-gradient(155deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff}
+.kfacts .wrap{display:grid;gap:22px}
+.kf-k{display:block;font:700 .74rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-bottom:10px}
+.kfacts h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.kf-f{margin-top:10px;font-size:.92rem;opacity:.85}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kf li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;min-width:0}
+.kf li svg{flex:none;margin-top:2px;color:var(--accent)}
+.kf li b{display:block;font-family:var(--display);font-size:1rem}
+.kf li span{display:block;font-size:.88rem;opacity:.88;line-height:1.45;margin-top:2px}
+@media(min-width:700px){.kf{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.kfacts .wrap{grid-template-columns:.8fr 2.2fr;align-items:center;gap:40px}.kf{grid-template-columns:repeat(4,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HousePainter", "name": "MJ Decorating", "description": "Qualified painters, decorators and joiners in Rochdale serving homes, developers and commercial clients around Manchester. Fully insured and guaranteed. Free no-obligation survey and quotation.", "telephone": "+44 7791 692162", "email": "sales@mj-decorating.co.uk", "url": "https://www.mj-decorating.co.uk/", "address": {"@type": "PostalAddress", "streetAddress": "41 Bolton Road", "addressLocality": "Rochdale", "addressRegion": "Greater Manchester", "postalCode": "OL11 3NQ", "addressCountry": "GB"}, "areaServed": "Greater Manchester", "sameAs": ["https://www.facebook.com/pages/Mj-Decoratingcouk/111920365626971", "https://twitter.com/MJDecoratingUK"], "knowsAbout": ["Interior and exterior decorating", "Airless spray painting", "Commercial and reinstatement painting", "Joinery and woodwork", "TV and film set decorating", "Full house refurbishment"]}</script>
 </head>
@@ -284,6 +298,8 @@ a[href^="tel:"]{white-space:nowrap}
   </div>
  </div>
 </section>
+
+
 
 
 <section class="strip" aria-label="At a glance">
@@ -364,19 +380,19 @@ a[href^="tel:"]{white-space:nowrap}
   <div class="grid c3">
    
    <article class="card"><div class="rev">
-    <div class="stars" role="img" aria-label="Customer testimonial"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+    
     <blockquote>“MJ Decorating have taken great care of my business and residential decorating needs for the last 15 years. They provide a prompt and efficient service and always treat my property as if it was their own. The price is always right.”</blockquote>
     <div class="who"><b>Paul McGee</b>Business &amp; residential customer</div>
    </div></article>
    
    <article class="card"><div class="rev">
-    <div class="stars" role="img" aria-label="Customer testimonial"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+    
     <blockquote>“Painted the whole of the outside of my house and he’s done an excellent job! Very consistent and great in co-operating. They finished the job in perfect timing but was not rushed, done just how I had in mind.”</blockquote>
     <div class="who"><b>Adnan</b>Exterior painting</div>
    </div></article>
    
    <article class="card"><div class="rev">
-    <div class="stars" role="img" aria-label="Customer testimonial"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+    
     <blockquote>“Has just finished decorating our lounge and dining room. Looks fabulous. Good job, right price and no mess to clean up.”</blockquote>
     <div class="who"><b>Dennis Crompton</b>Interior decorating</div>
    </div></article>

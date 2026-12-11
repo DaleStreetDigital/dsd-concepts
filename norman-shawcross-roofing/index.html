@@ -198,7 +198,7 @@ section{padding:72px 0}
 .mbar .btn{padding:15px 10px;font-size:1rem}
 @media(min-width:900px){.mbar{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-:root{--brand:#0e4c92;--brand-dark:#0b1b2e;--accent:#f97316;--accent-ink:#ffffff;--hero-bg:linear-gradient(180deg,#edf2f8 0%,#ffffff 100%);}.brand{font-size:1.25rem}.brand b{font-weight:800}
+:root{--brand:#0e4c92;--brand-dark:#0b1b2e;--accent:#f97316;--accent-ink:#ffffff;--hero-bg:linear-gradient(180deg,#edf2f8 0%,#ffffff 100%);}.brand{font-size:1.25rem}.brand b{font-weight:800}@media(max-width:899px){.hero{padding-top:18px}.hero-media{order:-1}.hero-media>img{aspect-ratio:16/10}.hero .badge{margin-top:-22px}}@media(max-width:899px){#contact *,.stats *,section li,section li *{min-width:0}.cinfo a,.cinfo div,.stats .n,section li{overflow-wrap:anywhere}}
 @media(min-width:900px){.gal.c3{grid-template-columns:repeat(3,1fr)}}
 h1,h2,h3{text-wrap:balance}
 a[href^="tel:"]{white-space:nowrap}
@@ -242,6 +242,20 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:899px){.hero.cover:before{background:color-mix(in srgb,var(--brand-dark) 84%,transparent)}}
 @media(min-width:900px){.hero.flip .wrap{grid-template-columns:.95fr 1.05fr}.hero.flip .hero-media{order:-1}.hero.flip .badge{left:auto;right:-30px}}
 .hero.flip .hero-media>img{border-radius:24px 120px 24px 24px}
+
+/* key facts strip: hero.panel moved under a photo hero (opt-in with hero.panel_strip) */
+.kfacts{padding:44px 0;background:linear-gradient(155deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff}
+.kfacts .wrap{display:grid;gap:22px}
+.kf-k{display:block;font:700 .74rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-bottom:10px}
+.kfacts h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.kf-f{margin-top:10px;font-size:.92rem;opacity:.85}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kf li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;min-width:0}
+.kf li svg{flex:none;margin-top:2px;color:var(--accent)}
+.kf li b{display:block;font-family:var(--display);font-size:1rem}
+.kf li span{display:block;font-size:.88rem;opacity:.88;line-height:1.45;margin-top:2px}
+@media(min-width:700px){.kf{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.kfacts .wrap{grid-template-columns:.8fr 2.2fr;align-items:center;gap:40px}.kf{grid-template-columns:repeat(4,1fr)}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "RoofingContractor", "name": "Norman Shawcross Roofing Ltd", "description": "One of the UK’s leading roofing contractors, based in Wigan. Felt and single ply roofing, liquid coatings, hot melt and tanking, green roofs, asphalt, cladding and tiling. SAFEcontractor, CHAS and Constructionline.", "telephone": "+44 1942 238047", "email": "", "url": "https://www.normanshawcross.co.uk/", "address": {"@type": "PostalAddress", "streetAddress": "Shawcross Buildings, Cambridge Street", "addressLocality": "Wigan", "addressRegion": "Greater Manchester", "postalCode": "WN1 3BJ", "addressCountry": "GB"}, "areaServed": "United Kingdom", "foundingDate": "1983", "knowsAbout": ["Felt roofing", "Single ply roofing", "Liquid coatings", "Green roofs", "Asphalt roofing", "Cladding", "Slating"]}</script>
 </head>
@@ -284,6 +298,8 @@ a[href^="tel:"]{white-space:nowrap}
   </div>
  </div>
 </section>
+
+
 
 
 <section class="strip" aria-label="At a glance">
@@ -367,7 +383,7 @@ a[href^="tel:"]{white-space:nowrap}
    <div class="sec-head" style="margin-bottom:0"><span class="kicker">Contact</span><h2 id="h-contact">Talk to us about your project</h2><p>Main contractors, local authorities, housing associations and commercial clients – tell us about your roofing project.</p></div>
    <ul class="cinfo">
     <li><span class="ico"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><div><small>Call</small><a href="tel:+441942238047">01942 238047</a></div></li>
-    <li><span class="ico"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><div><small>Email</small><a href="mailto:"></a></div></li>
+
     <li><span class="ico"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><small>Head office</small><span class="v">Shawcross Buildings, Cambridge Street, Wigan, WN1 3BJ</span></div></li>
     
    </ul>
@@ -391,7 +407,7 @@ a[href^="tel:"]{white-space:nowrap}
 
 <footer class="ftr">
  <div class="wrap">
-  <div><b>Norman Shawcross Roofing Ltd</b><br>Shawcross Buildings, Cambridge Street, Wigan, WN1 3BJ<br><a href="tel:+441942238047">01942 238047</a> · <a href="mailto:"></a></div>
+  <div><b>Norman Shawcross Roofing Ltd</b><br>Shawcross Buildings, Cambridge Street, Wigan, WN1 3BJ<br><a href="tel:+441942238047">01942 238047</a></div>
   <div>© 2026 Norman Shawcross Roofing Ltd</div>
   <p class="concept">Concept redesign by <a href="https://dalestreetdigital.com" rel="noopener">Dale Street Digital</a> — a sample for Norman Shawcross Roofing Ltd, not the live website. Copy, case studies and company details from normanshawcross.co.uk; incorporation date from Companies House (01701793). Stock photo: Bob Richards via StockSnap.io (CC0).</p>
  </div>
