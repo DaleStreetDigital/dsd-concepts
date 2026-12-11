@@ -212,6 +212,36 @@ a[href^="tel:"]{white-space:nowrap}
 .hero.dark .badge{background:#fff}
 .stats .n img{height:40px;width:auto}
 .stats .n img{height:46px}
+
+/* text-led hero panel (no photo) */
+.hpanel{position:relative;border-radius:24px;padding:30px 30px 58px;background:linear-gradient(155deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff;box-shadow:var(--shadow);overflow:hidden}
+.hpanel:before{content:"";position:absolute;right:-90px;top:-90px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.08)}
+.hpanel .hp-k{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.hpanel .hp-t{font:800 1.55rem/1.15 var(--display);letter-spacing:-.02em;margin:8px 0 18px;color:#fff}
+.hpanel ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.hpanel li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:13px 15px}
+.hpanel li svg{flex:none;margin-top:2px;color:var(--accent)}
+.hpanel li b{display:block;font-family:var(--display);font-size:1rem}
+.hpanel li span{display:block;font-size:.88rem;opacity:.85;line-height:1.45;margin-top:2px}
+.hpanel .hp-f{margin:16px 0 0;font-size:.85rem;opacity:.8}
+.hero-media .hpanel + .badge{bottom:-26px}
+
+/* hero variants (batch 4): .cover = full-bleed photo with brand overlay; .flip = image left on desktop */
+.hero.cover{position:relative;isolation:isolate;background:var(--brand-dark);color:#fff}
+.hero-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero.cover:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,color-mix(in srgb,var(--brand-dark) 94%,transparent) 0%,color-mix(in srgb,var(--brand-dark) 78%,transparent) 48%,color-mix(in srgb,var(--brand-dark) 25%,transparent) 100%)}
+.hero.cover .wrap{display:block}
+.hero.cover .wrap>div:first-child{max-width:640px}
+.hero.cover h1,.hero.cover .chips li{color:#fff}.hero.cover h1 .hl{color:var(--accent)}
+.hero.cover .sub{color:#e2e8f0}.hero.cover .eyebrow{background:rgba(255,255,255,.14);color:#fff}
+.hero.cover .chips .ic{color:var(--accent)}
+.hero.cover .btn-ghost{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.45)}
+.cover-badge{display:inline-flex;gap:14px;align-items:center;margin-top:30px;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px)}
+.cover-badge .big{font:800 1.9rem/1 var(--display);color:var(--accent)}.cover-badge .sm{font-size:.86rem;line-height:1.35;color:#e2e8f0}.cover-badge .sm b{display:block;color:#fff}
+@media(min-width:900px){.hero.cover{padding:120px 0 130px}}
+@media(max-width:899px){.hero.cover:before{background:color-mix(in srgb,var(--brand-dark) 84%,transparent)}}
+@media(min-width:900px){.hero.flip .wrap{grid-template-columns:.95fr 1.05fr}.hero.flip .hero-media{order:-1}.hero.flip .badge{left:auto;right:-30px}}
+.hero.flip .hero-media>img{border-radius:24px 120px 24px 24px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "RoofingContractor", "name": "Ultraflex Flat Roof Systems", "description": "Family-run fibre glass flat roof specialists in Swinton, Manchester since 1985. Seamless, waterproof GRP roofs with a 25-year guarantee for homes, businesses and churches across the UK.", "telephone": "+44 161 793 4186", "email": "enquiries@ultraflexflatroofs.co.uk", "url": "https://www.ultraflexflatroofs.co.uk/", "address": {"@type": "PostalAddress", "addressLocality": "Swinton, Manchester", "addressRegion": "Greater Manchester", "addressCountry": "GB"}, "areaServed": "United Kingdom", "foundingDate": "1985", "knowsAbout": ["Flat roofing", "Fibre glass (GRP) roofing", "Structural waterproofing", "Garden rooms"]}</script>
 </head>
@@ -234,6 +264,7 @@ a[href^="tel:"]{white-space:nowrap}
 <main id="main">
 <div id="top"></div>
 <section class="hero " aria-labelledby="h1">
+ 
  <div class="wrap">
   <div>
    <span class="eyebrow">Fibre glass roof specialists since 1985</span>
